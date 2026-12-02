@@ -1,4 +1,4 @@
-# CODE : READ 開発仕様書 v0.32
+# CODE : READ 開発仕様書 v0.33
 
 ## 1. 管理方針
 - 項目ごとに提案、承認、仕様書更新、次工程の順で進める。
@@ -151,3 +151,8 @@
 - crow.webp 99558 bytes、ray.webp 94724 bytes（731×800、WebP quality 35）、navi.webp 86824 bytes（800×731、quality 82）。合計281106 bytes。主人公を含む5枚合計446524 bytes。
 - 採用原本は維持。圧縮後の実機画質は未確認。3枚のZIPを作成済み、GitHub登録待ち。
 - v0.32：主要キャラクター軽量素材の実測容量を記録。
+
+## 19. 全主要キャラクター登録確認（v0.33）
+- main のルート直下に read_male.webp 80656 bytes、read_female.webp 84762 bytes、crow.webp 99558 bytes、ray.webp 94724 bytes、navi.webp 86824 bytes が存在することをGitHubツリーで確認。合計446524 bytes。
+- ファイル名・容量確認済み。今回の3枚のバイト単位の原本照合と実機表示は未実施。ゲームはWebPのみ参照する。既存PNGは維持。
+- v0.33：全主要キャラクター素材の登録完了。次はタイトル画面の設計を提案し、承認後に制作する。ゲーム本体・Pages公開は未実施。
